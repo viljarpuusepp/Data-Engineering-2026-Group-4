@@ -21,3 +21,8 @@ data/processed/*
 
 # Mac
 .DS_Store
+
+# IDE and local dbt build artifacts
+.idea/
+dbt/target/
+dbt/.user.yml
